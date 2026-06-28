@@ -261,22 +261,18 @@ const VOCAB_SETS = {
   saudacoes: {
     label: "Saudações e Despedidas",
     words: [
-      {pt:"Olá",en:"Hello"},{pt:"Oi",en:"Hi"},{pt:"Bom dia",en:"Good morning"},
-      {pt:"Boa tarde",en:"Good afternoon"},{pt:"Boa noite (cumprimento)",en:"Good evening"},
-      {pt:"Boa noite (despedida)",en:"Good night"},{pt:"Tchau",en:"Bye"},
+      {pt:"Olá",en:"Hello"},{pt:"Oi",en:"Hi"},{pt:"Ei!",en:"Hey!"},
+      {pt:"Bom dia",en:"Good morning"},{pt:"Boa tarde",en:"Good afternoon"},
+      {pt:"Boa noite (cumprimento)",en:"Good evening"},{pt:"Boa noite (despedida)",en:"Good night"},
+      {pt:"Tchau",en:"Bye"},{pt:"Até mais",en:"Goodbye"},
       {pt:"Até logo",en:"See you later"},{pt:"Até amanhã",en:"See you tomorrow"},
       {pt:"Até breve",en:"See you soon"},{pt:"Como vai você?",en:"How are you?"},
       {pt:"Tudo bem?",en:"How is it going?"},{pt:"Muito prazer",en:"Nice to meet you"},
-      {pt:"Cuide-se",en:"Take care"},{pt:"Até mais",en:"Goodbye"},
-      {pt:"E aí?",en:"What is up?"},{pt:"Ei!",en:"Hey!"},
-      {pt:"Saudações!",en:"Greetings!"},{pt:"Como vai? (formal)",en:"How do you do?"},
-      {pt:"Que bom te ver!",en:"Nice to see you!"},{pt:"Quanto tempo!",en:"Long time no see!"},
-      {pt:"Adeus!",en:"Farewell!"},{pt:"Falamos depois!",en:"Talk to you later!"},
-      {pt:"Tenha um bom dia!",en:"Have a good one!"},{pt:"Ótimo dia!",en:"Have a nice day!"},
-      {pt:"Nos vemos!",en:"See you around!"},{pt:"Até!",en:"Later!"},
-      {pt:"Durma bem!",en:"Sleep well!"},{pt:"Bons sonhos!",en:"Sweet dreams!"},
+      {pt:"Que bom te ver!",en:"Nice to see you!"},{pt:"Cuide-se",en:"Take care"},
+      {pt:"E aí?",en:"What is up?"},{pt:"Falamos depois!",en:"Talk to you later!"},
+      {pt:"Tenha um ótimo dia!",en:"Have a nice day!"},{pt:"Durma bem!",en:"Sleep well!"},
       {pt:"Com licença",en:"Excuse me"},{pt:"De nada",en:"You are welcome"},
-      {pt:"Por favor",en:"Please"}
+      {pt:"Por favor",en:"Please"},{pt:"Obrigado",en:"Thank you"}
     ]
   },
   numeros: {
@@ -303,11 +299,10 @@ const VOCAB_SETS = {
       {pt:"Verde",en:"Green"},{pt:"Laranja",en:"Orange"},{pt:"Roxo",en:"Purple"},
       {pt:"Rosa",en:"Pink"},{pt:"Marrom",en:"Brown"},{pt:"Preto",en:"Black"},
       {pt:"Branco",en:"White"},{pt:"Cinza",en:"Gray"},{pt:"Bege",en:"Beige"},
-      {pt:"Turquesa",en:"Turquoise"},{pt:"Dourado",en:"Golden"},{pt:"Prateado",en:"Silver"},
-      {pt:"Vinho",en:"Burgundy"},{pt:"Azul-marinho",en:"Navy blue"},
-      {pt:"Verde-limao",en:"Lime green"},{pt:"Coral",en:"Coral"},
-      {pt:"Violeta",en:"Violet"},{pt:"Indigo",en:"Indigo"},{pt:"Salmon",en:"Salmon"},
-      {pt:"Lilás",en:"Lilac"},{pt:"Creme",en:"Cream"},{pt:"Ciano",en:"Cyan"}
+      {pt:"Dourado",en:"Golden"},{pt:"Prateado",en:"Silver"},
+      {pt:"Azul-marinho",en:"Navy blue"},{pt:"Verde-claro",en:"Light green"},
+      {pt:"Azul-claro",en:"Light blue"},{pt:"Vermelho-escuro",en:"Dark red"},
+      {pt:"Violeta",en:"Violet"},{pt:"Turquesa",en:"Turquoise"}
     ]
   },
   diasSemana: {
@@ -328,14 +323,14 @@ const VOCAB_SETS = {
     label: "Família e Pessoas",
     words: [
       {pt:"Pai",en:"Father"},{pt:"Mãe",en:"Mother"},{pt:"Irmão",en:"Brother"},
-      {pt:"Irmã",en:"Sister"},{pt:"Avô (masculino)",en:"Grandfather"},
-      {pt:"Avó (feminino)",en:"Grandmother"},{pt:"Tio",en:"Uncle"},{pt:"Tia",en:"Aunt"},
-      {pt:"Primo",en:"Cousin"},{pt:"Sobrinho",en:"Nephew"},{pt:"Sobrinha",en:"Niece"},
-      {pt:"Marido",en:"Husband"},{pt:"Esposa",en:"Wife"},{pt:"Filho",en:"Son"},
-      {pt:"Filha",en:"Daughter"},{pt:"Bebê",en:"Baby"},{pt:"Criança",en:"Child"},
-      {pt:"Amigo",en:"Friend"},{pt:"Vizinho",en:"Neighbor"},{pt:"Professor",en:"Teacher"},
-      {pt:"Aluno",en:"Student"},{pt:"Médico",en:"Doctor"},{pt:"Enfermeiro",en:"Nurse"},
-      {pt:"Policial",en:"Police officer"},{pt:"Bombeiro",en:"Firefighter"}
+      {pt:"Irmã",en:"Sister"},{pt:"Avô",en:"Grandfather"},{pt:"Avó",en:"Grandmother"},
+      {pt:"Tio",en:"Uncle"},{pt:"Tia",en:"Aunt"},{pt:"Primo",en:"Cousin"},
+      {pt:"Filho",en:"Son"},{pt:"Filha",en:"Daughter"},{pt:"Bebê",en:"Baby"},
+      {pt:"Criança",en:"Child"},{pt:"Amigo",en:"Friend"},{pt:"Colega",en:"Classmate"},
+      {pt:"Vizinho",en:"Neighbor"},{pt:"Professor",en:"Teacher"},{pt:"Aluno",en:"Student"},
+      {pt:"Médico",en:"Doctor"},{pt:"Enfermeiro",en:"Nurse"},{pt:"Cozinheiro",en:"Cook"},
+      {pt:"Motorista",en:"Driver"},{pt:"Diretor",en:"Principal"},{pt:"Menino",en:"Boy"},
+      {pt:"Menina",en:"Girl"}
     ]
   },
   animais: {
@@ -348,9 +343,9 @@ const VOCAB_SETS = {
       {pt:"Girafa",en:"Giraffe"},{pt:"Macaco",en:"Monkey"},{pt:"Coelho",en:"Rabbit"},
       {pt:"Rato",en:"Mouse"},{pt:"Cobra",en:"Snake"},{pt:"Sapo",en:"Frog"},
       {pt:"Tartaruga",en:"Turtle"},{pt:"Borboleta",en:"Butterfly"},{pt:"Abelha",en:"Bee"},
-      {pt:"Formiga",en:"Ant"},{pt:"Aranha",en:"Spider"},{pt:"Lobo",en:"Wolf"},
-      {pt:"Urso",en:"Bear"},{pt:"Pato",en:"Duck"},{pt:"Golfinho",en:"Dolphin"},
-      {pt:"Tubarão",en:"Shark"},{pt:"Crocodilo",en:"Crocodile"},{pt:"Pinguim",en:"Penguin"}
+      {pt:"Pato",en:"Duck"},{pt:"Golfinho",en:"Dolphin"},{pt:"Tubarão",en:"Shark"},
+      {pt:"Urso",en:"Bear"},{pt:"Pinguim",en:"Penguin"},{pt:"Papagaio",en:"Parrot"},
+      {pt:"Formiga",en:"Ant"},{pt:"Aranha",en:"Spider"},{pt:"Lobo",en:"Wolf"}
     ]
   },
   alimentacao: {
@@ -359,13 +354,13 @@ const VOCAB_SETS = {
       {pt:"Pão",en:"Bread"},{pt:"Arroz",en:"Rice"},{pt:"Feijão",en:"Beans"},
       {pt:"Frango",en:"Chicken"},{pt:"Carne",en:"Meat"},{pt:"Peixe",en:"Fish"},
       {pt:"Ovo",en:"Egg"},{pt:"Queijo",en:"Cheese"},{pt:"Leite",en:"Milk"},
-      {pt:"Suco",en:"Juice"},{pt:"Água",en:"Water"},{pt:"Café",en:"Coffee"},
-      {pt:"Chá",en:"Tea"},{pt:"Maçã",en:"Apple"},{pt:"Banana",en:"Banana"},
-      {pt:"Laranja",en:"Orange"},{pt:"Uva",en:"Grape"},{pt:"Morango",en:"Strawberry"},
-      {pt:"Cenoura",en:"Carrot"},{pt:"Batata",en:"Potato"},{pt:"Tomate",en:"Tomato"},
-      {pt:"Alface",en:"Lettuce"},{pt:"Bolo",en:"Cake"},{pt:"Sorvete",en:"Ice cream"},
-      {pt:"Chocolate",en:"Chocolate"},{pt:"Pizza",en:"Pizza"},{pt:"Hambúrguer",en:"Hamburger"},
-      {pt:"Sal",en:"Salt"},{pt:"Açúcar",en:"Sugar"},{pt:"Manteiga",en:"Butter"}
+      {pt:"Suco",en:"Juice"},{pt:"Água",en:"Water"},{pt:"Chá",en:"Tea"},
+      {pt:"Maçã",en:"Apple"},{pt:"Banana",en:"Banana"},{pt:"Laranja",en:"Orange"},
+      {pt:"Uva",en:"Grape"},{pt:"Morango",en:"Strawberry"},{pt:"Cenoura",en:"Carrot"},
+      {pt:"Batata",en:"Potato"},{pt:"Tomate",en:"Tomato"},{pt:"Bolo",en:"Cake"},
+      {pt:"Sorvete",en:"Ice cream"},{pt:"Chocolate",en:"Chocolate"},{pt:"Pizza",en:"Pizza"},
+      {pt:"Hambúrguer",en:"Hamburger"},{pt:"Sal",en:"Salt"},{pt:"Açúcar",en:"Sugar"},
+      {pt:"Biscoito",en:"Cookie"},{pt:"Sanduíche",en:"Sandwich"},{pt:"Sopa",en:"Soup"}
     ]
   },
   escola: {
@@ -376,12 +371,10 @@ const VOCAB_SETS = {
       {pt:"Tesoura",en:"Scissors"},{pt:"Cola",en:"Glue"},{pt:"Mochila",en:"Backpack"},
       {pt:"Quadro",en:"Blackboard"},{pt:"Mesa",en:"Table"},{pt:"Cadeira",en:"Chair"},
       {pt:"Porta",en:"Door"},{pt:"Janela",en:"Window"},{pt:"Computador",en:"Computer"},
-      {pt:"Calculadora",en:"Calculator"},{pt:"Mapa",en:"Map"},{pt:"Dicionário",en:"Dictionary"},
-      {pt:"Papel",en:"Paper"},{pt:"Pincel",en:"Brush"},{pt:"Tinta",en:"Paint"},
+      {pt:"Mapa",en:"Map"},{pt:"Dicionário",en:"Dictionary"},{pt:"Papel",en:"Paper"},
       {pt:"Giz",en:"Chalk"},{pt:"Aula",en:"Class"},{pt:"Prova",en:"Test"},
-      {pt:"Tarefa",en:"Homework"},{pt:"Nota",en:"Grade"},{pt:"Recreio",en:"Recess"},
-      {pt:"Biblioteca",en:"Library"},{pt:"Laboratório",en:"Laboratory"},
-      {pt:"Diretoria",en:"Principal office"}
+      {pt:"Tarefa",en:"Homework"},{pt:"Recreio",en:"Recess"},{pt:"Biblioteca",en:"Library"},
+      {pt:"Celular",en:"Cell phone"},{pt:"Estojo",en:"Pencil case"}
     ]
   },
   corpo: {
@@ -391,11 +384,11 @@ const VOCAB_SETS = {
       {pt:"Olho",en:"Eye"},{pt:"Nariz",en:"Nose"},{pt:"Boca",en:"Mouth"},
       {pt:"Ouvido",en:"Ear"},{pt:"Pescoço",en:"Neck"},{pt:"Ombro",en:"Shoulder"},
       {pt:"Braço",en:"Arm"},{pt:"Cotovelo",en:"Elbow"},{pt:"Mão",en:"Hand"},
-      {pt:"Dedo",en:"Finger"},{pt:"Peito",en:"Chest"},{pt:"Costas",en:"Back"},
-      {pt:"Barriga",en:"Belly"},{pt:"Quadril",en:"Hip"},{pt:"Perna",en:"Leg"},
-      {pt:"Joelho",en:"Knee"},{pt:"Pé",en:"Foot"},{pt:"Tornozelo",en:"Ankle"},
-      {pt:"Dente",en:"Tooth"},{pt:"Língua",en:"Tongue"},{pt:"Coração",en:"Heart"},
-      {pt:"Pulmão",en:"Lung"}
+      {pt:"Dedo",en:"Finger"},{pt:"Costas",en:"Back"},{pt:"Barriga",en:"Belly"},
+      {pt:"Perna",en:"Leg"},{pt:"Joelho",en:"Knee"},{pt:"Pé",en:"Foot"},
+      {pt:"Tornozelo",en:"Ankle"},{pt:"Dente",en:"Tooth"},{pt:"Língua",en:"Tongue"},
+      {pt:"Lábio",en:"Lip"},{pt:"Sobrancelha",en:"Eyebrow"},{pt:"Polegar",en:"Thumb"},
+      {pt:"Calcanhar",en:"Heel"}
     ]
   },
   clima: {
@@ -405,12 +398,12 @@ const VOCAB_SETS = {
       {pt:"Vento",en:"Wind"},{pt:"Nuvem",en:"Cloud"},{pt:"Tempestade",en:"Storm"},
       {pt:"Trovão",en:"Thunder"},{pt:"Relâmpago",en:"Lightning"},{pt:"Neblina",en:"Fog"},
       {pt:"Arco-íris",en:"Rainbow"},{pt:"Quente",en:"Hot"},{pt:"Frio",en:"Cold"},
-      {pt:"Morno",en:"Warm"},{pt:"Úmido",en:"Humid"},{pt:"Seco",en:"Dry"},
+      {pt:"Morno",en:"Warm"},{pt:"Ensolarado",en:"Sunny"},{pt:"Nublado",en:"Cloudy"},
       {pt:"Inverno",en:"Winter"},{pt:"Verão",en:"Summer"},{pt:"Outono",en:"Autumn"},
       {pt:"Primavera",en:"Spring"},{pt:"Montanha",en:"Mountain"},{pt:"Rio",en:"River"},
       {pt:"Mar",en:"Sea"},{pt:"Praia",en:"Beach"},{pt:"Floresta",en:"Forest"},
-      {pt:"Deserto",en:"Desert"},{pt:"Vulcão",en:"Volcano"},{pt:"Ilha",en:"Island"},
-      {pt:"Lago",en:"Lake"},{pt:"Cachoeira",en:"Waterfall"},{pt:"Campo",en:"Field"}
+      {pt:"Ilha",en:"Island"},{pt:"Lago",en:"Lake"},{pt:"Cachoeira",en:"Waterfall"},
+      {pt:"Campo",en:"Field"},{pt:"Deserto",en:"Desert"},{pt:"Céu",en:"Sky"}
     ]
   }
 };
