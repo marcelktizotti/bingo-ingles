@@ -26,6 +26,7 @@ header{text-align:center;margin-bottom:32px;}
 .header-badge{display:inline-block;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:50px;padding:5px 18px;font-size:.78rem;font-weight:700;color:rgba(255,255,255,.45);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:12px;}
 h1{font-family:'Fredoka One',cursive;font-size:clamp(2rem,5vw,3rem);color:var(--yellow);text-shadow:3px 3px 0 rgba(0,0,0,.35);line-height:1.1;}
 .subtitle{color:rgba(255,255,255,.5);font-size:.95rem;margin-top:8px;font-weight:600;}
+.header-actions{display:flex;justify-content:center;margin-top:16px;}
 .vocab-selector{margin-bottom:28px;}
 .vocab-selector-label{font-family:'Fredoka One',cursive;color:rgba(255,255,255,.55);font-size:.85rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;text-align:center;}
 .vocab-btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;}
@@ -95,6 +96,7 @@ h1{font-family:'Fredoka One',cursive;font-size:clamp(2rem,5vw,3rem);color:var(--
 .tip-text{color:rgba(255,255,255,.7);font-size:.88rem;line-height:1.55;}
 .vocab-count{font-size:.78rem;color:rgba(255,255,255,.35);text-align:center;margin-bottom:16px;font-weight:600;}
 .vocab-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:16px;}
+.vocab-toolbar-right{display:flex;gap:8px;flex-wrap:wrap;}
 @media(max-width:520px){.card-controls{flex-direction:column;align-items:flex-start;}.cards-grid{grid-template-columns:1fr;}.card-grid{gap:3px;padding:7px;}.card-cell{font-size:.62rem;min-height:36px;padding:4px 2px;}}
 .editor-overlay{display:none;position:fixed;inset:0;z-index:100;background:rgba(10,10,26,.88);backdrop-filter:blur(4px);align-items:flex-start;justify-content:center;padding:24px 12px;overflow-y:auto;}
 .editor-overlay.open{display:flex;}
@@ -174,6 +176,9 @@ h1{font-family:'Fredoka One',cursive;font-size:clamp(2rem,5vw,3rem);color:var(--
     <div class="header-badge">Ferramenta do Professor</div>
     <h1>Bingo de Inglês</h1>
     <p class="subtitle">Selecione o vocabulário, gere as cartelas e sorteie ao vivo em sala</p>
+    <div class="header-actions">
+      <button class="btn btn-blue btn-sm" onclick="downloadUpdatedFile()" title="Baixa este arquivo HTML completo, com o vocabulário atual">⬇ Baixar este arquivo HTML</button>
+    </div>
   </header>
 
   <div class="vocab-selector">
@@ -199,6 +204,7 @@ h1{font-family:'Fredoka One',cursive;font-size:clamp(2rem,5vw,3rem);color:var(--
       <div class="step"><div class="step-num">5</div><div class="step-text">Vence quem completar <strong>uma linha, coluna ou diagonal</strong> primeiro e gritar <strong>BINGO!</strong></div></div>
       <div class="tip-box"><div><div class="tip-label">Dica pedagógica</div><div class="tip-text">Ao revelar cada palavra, peça aos alunos que repitam a versão em inglês em voz alta antes de marcar. Isso reforça a pronúncia e a associação tradução–som.</div></div></div>
       <div class="tip-box" style="background:rgba(255,217,61,.07);border-color:rgba(255,217,61,.22);margin-top:10px;"><div><div class="tip-label" style="color:var(--yellow);">Download do PDF</div><div class="tip-text">O PDF é gerado diretamente no navegador — vetorial, nítido e pronto para impressão. Sem pop-ups, sem configurações de impressora.</div></div></div>
+      <div class="tip-box" style="background:rgba(17,138,178,.08);border-color:rgba(17,138,178,.25);margin-top:10px;"><div><div class="tip-label" style="color:var(--blue);">Salvar este arquivo</div><div class="tip-text">A qualquer momento você pode clicar em <strong style="color:#fff;">"Baixar este arquivo HTML"</strong>, no topo da página, para salvar uma cópia completa da ferramenta — com o vocabulário atual — no seu computador, mesmo sem ter feito nenhuma alteração.</div></div></div>
     </div>
   </div>
 
@@ -206,7 +212,10 @@ h1{font-family:'Fredoka One',cursive;font-size:clamp(2rem,5vw,3rem);color:var(--
   <div id="palavras" class="panel">
     <div class="vocab-toolbar">
       <p class="vocab-count" id="vocabCount" style="margin:0;"></p>
-      <button class="btn btn-purple btn-sm" onclick="openEditor()">✏️ Editar vocabulário</button>
+      <div class="vocab-toolbar-right">
+        <button class="btn btn-purple btn-sm" onclick="openEditor()">✏️ Editar vocabulário</button>
+        <button class="btn btn-blue btn-sm" onclick="downloadUpdatedFile()">⬇ Baixar arquivo HTML</button>
+      </div>
     </div>
     <div class="words-grid" id="wordsGrid"></div>
     <div class="download-bar" id="downloadBar" style="display:none;">
@@ -787,7 +796,8 @@ function saveEditor(){
 }
 
 /* ═══════════════════════════════════════════════════════
-   DOWNLOAD DO ARQUIVO HTML ATUALIZADO
+   DOWNLOAD DO ARQUIVO HTML — sempre disponível
+   (funciona tanto sem alterações quanto após editar o vocabulário)
 ═══════════════════════════════════════════════════════ */
 function downloadUpdatedFile(){
   const marker = '/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n   BANCO DE VOCABULARIO \u2014 TODOS OS TEMAS\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */';
@@ -807,7 +817,7 @@ function downloadUpdatedFile(){
   }
   if(html[i]===';') i++;
   const serialized = _serializeVocabSets();
-  const newHtml = html.slice(0, constIdx) + constStart + serialized + ';\n' + html.slice(i);
+  const newHtml = '<!DOCTYPE html>\n' + html.slice(0, constIdx) + constStart + serialized + ';\n' + html.slice(i);
   const blob = new Blob([newHtml], {type:'text/html;charset=utf-8'});
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
